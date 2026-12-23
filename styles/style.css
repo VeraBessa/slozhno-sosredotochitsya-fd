@@ -8,7 +8,6 @@
   background-position: center;
   background-size: cover;
   background-attachment: fixed;
-  height: 5008px;
 }
 
 .header {
@@ -218,14 +217,12 @@
 
 .cards__gallery-item {
   min-width: 0;
-  min-height: 0;
 }
 
 .cards__img {
   display: block;
   width: 100%;
-  height: 100%;
-  object-fit: cover;
+  height: auto;
 }
 
 .footer {
@@ -234,6 +231,7 @@
   display: flex;
   justify-content: center;
   align-items: center;
+  padding-top: 40px;
 }
 
 .footer__title {
@@ -306,9 +304,14 @@
 
   .cards__gallery {
     grid-template-columns: repeat(3, 1fr);
-    grid-template-rows: 1fr 1.2fr 1.8fr;
-    aspect-ratio: 0.95 / 1;
+    grid-template-rows: repeat(3, auto);
     gap: 20px;
+  }
+
+  .cards__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
   }
 
   .cards__gallery-item_sunset {
