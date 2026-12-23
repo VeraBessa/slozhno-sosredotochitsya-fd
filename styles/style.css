@@ -8,6 +8,7 @@
   background-position: center;
   background-size: cover;
   background-attachment: fixed;
+  height: 5008px;
 }
 
 .header {
@@ -306,7 +307,8 @@
 
   .cards__gallery {
     grid-template-columns: repeat(3, 1fr);
-    grid-template-rows: repeat(3, 1fr);
+    grid-template-rows: 1fr 1.2fr 1.8fr;
+    aspect-ratio: 0.95 / 1;
     gap: 20px;
   }
 
