@@ -152,11 +152,13 @@
 .section__content {
   display: flex;
   flex-direction: column;
+  gap: 20px;
 }
 
 .section__content_columns {
   display: flex;
   flex-direction: column;
+  gap: 20px;
 }
 
 .cards__list-title {
@@ -182,7 +184,6 @@
   font-size: 18px;
   line-height: 23.4px;
   color: var(--color-text-card);
-  margin-bottom: 20px;
 }
 
 .cards-text_link {
@@ -234,7 +235,6 @@
   justify-content: center;
   align-items: center;
   padding-top: 40px;
-  bottom: 20px;
 }
 
 .footer__title {
