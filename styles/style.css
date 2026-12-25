@@ -1,9 +1,6 @@
-/* Основные стили проекта. Это стили для темы, которую вы верстаете первой. */
+/* Основные стили проекта */
 
 .page {
-  /* сохраните в разметке и стилях класс page у тега body. 
-  Он удобен, чтобы составлять селекторы для разных цветовых
-   тем. */
   background-image: var(--bg-image);
   background-position: center;
   background-size: cover;
@@ -159,7 +156,6 @@
 
 .cards__list-title {
   font-weight: 700;
-  font-style: bold;
   font-size: 18px;
   line-height: 23.4px;
   color: var(--color-cards__title);
@@ -168,7 +164,6 @@
 
 .cards__list-title-text {
   font-weight: 700;
-  font-style: bold;
   font-size: 18px;
   line-height: 23.4px;
   margin-bottom: 10px;
@@ -176,7 +171,6 @@
 
 .cards__list-text {
   font-weight: 400;
-  font-style: normal;
   font-size: 18px;
   line-height: 23.4px;
   color: var(--color-text-card);
@@ -199,7 +193,6 @@
 
 .cards-text_regular {
   font-weight: 400;
-  font-style: normal;
   font-size: 18px;
   line-height: 23.4px;
   margin: 10px 0;
@@ -209,6 +202,8 @@
   margin-bottom: 20px;
 }
 
+/* Галерея */
+
 .cards__gallery {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
@@ -217,6 +212,7 @@
 
 .cards__gallery-item {
   min-width: 0;
+  min-height: 0;
 }
 
 .cards__img {
@@ -237,11 +233,12 @@
 .footer__title {
   font-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
   font-weight: 700;
-  font-style: Bold;
   line-height: 83%;
   color: var(--color-title);
-  text-shadow: 2px 2px 0px var(--accent-color);
+  text-shadow: 2px 2px 0 var(--accent-color);
 }
+
+/* Планшет */
 
 @media (width >= 768px) {
   .header {
@@ -297,15 +294,22 @@
   }
 
   .section__content_columns {
-    grid-column: 1/4;
+    grid-column: 1 / 4;
     display: grid;
     grid-template-columns: 1fr;
   }
 
+  /* Галерея */
+
   .cards__gallery {
-    grid-template-columns: repeat(3, 1fr);
-    grid-template-rows: repeat(3, auto);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-rows: repeat(3, 1fr);
     gap: 20px;
+  }
+
+  .cards__gallery-item {
+    min-height: 0;
+    overflow: hidden;
   }
 
   .cards__img {
@@ -348,10 +352,13 @@
   }
 }
 
+/* Компьютер */
+
 @media (width >= 1024px) {
   .header {
     min-height: 768px;
   }
+
   .header__theme-menu {
     justify-self: center;
     align-self: start;
