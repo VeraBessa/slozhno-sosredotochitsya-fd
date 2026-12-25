@@ -8,6 +8,7 @@
   background-position: center;
   background-size: cover;
   background-attachment: fixed;
+  font-family: 'IBM Plex mono', sans-serif;
 }
 
 .header {
@@ -116,6 +117,7 @@
   padding: 0 10px;
   color: var(--color-title);
   text-shadow: 4px 4px 0 var(--accent-color);
+  word-spacing: 10px;
 }
 
 .hero__text {
@@ -299,10 +301,6 @@
   .section__content {
     grid-column: 2 / 4;
     min-width: 0;
-  }
-
-  .cards__list-text {
-    max-width: 86.5%;
   }
 
   .section__content_columns {
