@@ -298,6 +298,7 @@
   .section__content {
     grid-column: 2 / 4;
     min-width: 0;
+    padding-bottom: 20px;
   }
 
   .section__content_columns {
