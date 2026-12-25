@@ -297,12 +297,12 @@
   }
 
   .section__content {
-  grid-column: 2 / 4;
-  min-width: 0;
+    grid-column: 2 / 4;
+    min-width: 0;
   }
 
   .cards__list-text {
-    max-width: 87%;
+    max-width: 86%;
   }
 
   .section__content_columns {
@@ -316,7 +316,7 @@
     grid-template-columns: repeat(3, minmax(0, 1fr));
     grid-template-rows: repeat(3, 1fr);
     gap: 20px;
-    aspect-ratio: 0.9 / 1;
+    aspect-ratio: 0.8 / 1;
   }
 
   .cards__img {
