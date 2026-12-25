@@ -205,6 +205,10 @@
   margin: 10px 0;
 }
 
+.article {
+  gap: 20px;
+}
+
 .title {
   margin-bottom: 20px;
 }
@@ -303,11 +307,11 @@
   }
 
   .cards__gallery {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  grid-template-rows: repeat(3, 1fr);
-  gap: 20px;
-  aspect-ratio: 0.9 / 1;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-rows: repeat(3, 1fr);
+    gap: 20px;
+    aspect-ratio: 0.9 / 1;
   }
 
   .cards__img {
