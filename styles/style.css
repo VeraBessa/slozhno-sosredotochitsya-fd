@@ -294,6 +294,10 @@
     gap: 20px;
   }
 
+  .cards__list-text {
+    max-width: 86.5%;
+  }
+
   .cards__list-title {
     grid-column: 1;
   }
