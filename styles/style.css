@@ -168,12 +168,17 @@
   margin-bottom: 20px;
 }
 
+article {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
 .cards__list-title-text {
   font-weight: 700;
   font-style: bold;
   font-size: 18px;
   line-height: 23.4px;
-  margin-bottom: 10px;
 }
 
 .cards__list-text {
@@ -205,10 +210,6 @@
   font-size: 18px;
   line-height: 23.4px;
   margin: 10px 0;
-}
-
-.article {
-  gap: 20px;
 }
 
 .title {
