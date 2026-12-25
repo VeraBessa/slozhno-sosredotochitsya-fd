@@ -135,18 +135,18 @@
 
 .content {
   margin: 0 10px 40px;
+  gap: 50px;
 }
 
 .cards__list {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 50px;
+  gap: 30px;
 }
 
 .section {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 20px;
 }
 
 .section__content {
@@ -292,10 +292,6 @@
   .section {
     grid-template-columns: repeat(3, 1fr);
     gap: 20px;
-  }
-
-  .cards__list-text {
-    max-width: 86.5%;
   }
 
   .cards__list-title {
