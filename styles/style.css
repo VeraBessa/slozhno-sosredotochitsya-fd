@@ -322,7 +322,8 @@
   }
 
   .gallery {
-    margin-top: 130px;
+    position: relative;
+    top: 130px;
   }
 
   .cards__gallery {
