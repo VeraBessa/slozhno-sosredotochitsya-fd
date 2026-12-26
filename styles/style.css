@@ -328,7 +328,7 @@
   .cards__gallery {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    grid-template-rows: repeat(3, 270px);
+    grid-template-rows: repeat(3, 0.8fr);
     gap: 20px;
     aspect-ratio: 2.2 / 1;
   }
