@@ -318,7 +318,7 @@
   }
 
   .gallery {
-    padding-top: 24px;
+    padding-top: 35px;
   }
 
   .cards__gallery {
@@ -389,6 +389,14 @@
 
   .section__content {
     padding-bottom: 0px;
+  }
+
+  .cards__list-title-text {
+    font-weight: 700;
+    font-style: bold;
+    font-size: 18px;
+    line-height: 23.4px;
+    margin-bottom: 5px;
   }
 
   .section__content_columns {
