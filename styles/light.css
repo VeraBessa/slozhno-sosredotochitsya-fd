@@ -17,6 +17,7 @@
   --button__hover: rgba(53, 52, 48, 0.4);
   --border__button__decor: rgba(53, 52, 48, 1);
   --color-cards__title: rgba(53, 52, 48, 1);
+  --bg-color: rgba(255, 241, 247, 1);
   .header__REC-text {
     display: none;
   }
@@ -32,6 +33,7 @@
     --button__hover: rgba(53, 52, 48, 0.4);
     --border__button__decor: rgba(53, 52, 48, 1);
     --color-cards__title: rgba(53, 52, 48, 1);
+    --bg-color: rgba(255, 241, 247, 1);
   }
 
   :root.theme-auto .header__REC-text {
