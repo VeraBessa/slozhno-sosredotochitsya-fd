@@ -25,7 +25,7 @@
 }
 
 @media (prefers-color-scheme: light) {
-  :root.theme-auto {
+  :root {
     --bg-image: url(../images/cover-image-light.png);
     --accent-color: rgba(255, 141, 203, 1);
     --color-text-card: rgba(53, 52, 48, 1);
@@ -36,8 +36,10 @@
     --color-cards__title: rgba(53, 52, 48, 1);
     --bg-color: rgba(255, 241, 247, 1);
   }
+}
 
-  :root.theme-auto .header__REC-text {
+:root.theme-auto .header__REC-text {
     display: none;
   }
-}
+
+
