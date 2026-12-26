@@ -317,13 +317,16 @@
     gap: 20px;
   }
 
+  .gallery {
+    margin-top: 10px;
+  }
+
   .cards__gallery {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     grid-template-rows: repeat(3, 1fr);
     gap: 20px;
     aspect-ratio: 1.9 / 1;
-    padding-top: 10px;
   }
 
   .cards__img {
