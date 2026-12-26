@@ -296,10 +296,6 @@
     gap: 20px;
   }
 
-  .cards__list-title-text {
-    margin-bottom: 0;
-  }
-
   .cards__list-title {
     grid-column: 1;
   }
@@ -367,6 +363,8 @@
 
   .footer {
     min-height: 1024px;
+    position: relative;
+    top: 130px;
   }
 
   .footer__title {
