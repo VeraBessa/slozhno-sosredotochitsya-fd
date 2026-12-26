@@ -303,13 +303,13 @@
   .section__content {
     grid-column: 2 / 4;
     min-width: 0;
-    padding-bottom: 25px;
   }
 
   .section__content_columns {
     grid-column: 1/4;
     display: grid;
     grid-template-columns: 1fr;
+    gap: 20px;
   }
 
   .cards__gallery {
