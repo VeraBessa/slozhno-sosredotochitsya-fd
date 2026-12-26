@@ -318,8 +318,7 @@
   }
 
   .gallery {
-    position: relative;
-    top: 130px;
+    padding-top: 130px;
   }
 
   .cards__gallery {
@@ -363,8 +362,6 @@
 
   .footer {
     min-height: 1024px;
-    position: relative;
-    top: 130px;
   }
 
   .footer__title {
