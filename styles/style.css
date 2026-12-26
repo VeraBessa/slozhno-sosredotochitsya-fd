@@ -330,7 +330,7 @@
     grid-template-columns: repeat(3, minmax(0, 1fr));
     grid-template-rows: repeat(3, 1fr);
     gap: 20px;
-    aspect-ratio: 3 / 1;
+    aspect-ratio: 5 / 1;
   }
 
   .cards__img {
