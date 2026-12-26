@@ -134,8 +134,6 @@
 }
 
 .content {
-  display: flex;
-  flex-direction: column;
   margin: 0 10px 40px;
   gap: 50px;
 }
@@ -305,6 +303,7 @@
   .section__content {
     grid-column: 2 / 4;
     min-width: 0;
+    padding-bottom: 0;
   }
 
   .section__content_columns {
