@@ -36,10 +36,11 @@
     --color-cards__title: rgba(53, 52, 48, 1);
     --bg-color: rgba(255, 241, 247, 1);
   }
-}
-
-:root.theme-auto .header__REC-text {
+  :root.theme-auto .header__REC-text {
     display: none;
   }
+}
+
+
 
 
