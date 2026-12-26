@@ -321,6 +321,10 @@
     padding-top: 35px;
   }
 
+  .gallery__title {
+    margin-bottom: 20px;
+  }
+
   .cards__gallery {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
