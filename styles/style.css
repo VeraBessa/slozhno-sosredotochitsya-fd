@@ -300,6 +300,10 @@
     grid-column: 1;
   }
 
+  .cards__list-text {
+    max-width: 95%;
+  }
+
   .section__content {
     grid-column: 2 / 4;
     min-width: 0;
