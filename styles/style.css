@@ -397,6 +397,14 @@
     gap: 20px;
   }
 
+  .cards__list-text {
+    max-width: 100%;
+  }
+
+  .gallery {
+    margin-top: 0;
+  }
+
   .footer {
     min-height: 768px;
   }
