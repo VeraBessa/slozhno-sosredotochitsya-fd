@@ -296,6 +296,10 @@
     gap: 20px;
   }
 
+  .cards__list-title-text {
+    margin-bottom: 0;
+  }
+
   .cards__list-title {
     grid-column: 1;
   }
