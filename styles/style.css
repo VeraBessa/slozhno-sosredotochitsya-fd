@@ -281,7 +281,7 @@
   }
 
   .content {
-    margin-bottom: 60px;
+    margin-bottom: 70px;
   }
 
   .section {
@@ -400,6 +400,11 @@
     font-size: 18px;
     line-height: 23.4px;
   }
+
+  .content {
+    gap: 50px;
+  }
+
   .section {
     grid-template-columns: repeat(3, 1fr);
     gap: 20px;
