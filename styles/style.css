@@ -292,6 +292,7 @@
   .cards__list-title {
     grid-column: 1;
     margin-bottom: 0;
+    max-width: 230px;
   }
 
   .cards__list {
@@ -403,6 +404,10 @@
 
   .content {
     gap: 50px;
+  }
+
+  .cards__list-title {
+    max-width: 260px;
   }
 
   .section {
