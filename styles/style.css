@@ -281,7 +281,7 @@
   }
 
   .content {
-    margin-bottom: 70px;
+    gap: 70px;
   }
 
   .section {
