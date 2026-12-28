@@ -285,20 +285,31 @@
   }
 
   .section {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+  }
+  
+  .cards__list-title {
+    grid-column: 1;
+    margin-bottom: 0;
   }
 
   .cards__list {
-    grid-column: auto;
-  }
-
-  .cards__list-title {
-    grid-column: auto;
-    margin-bottom: 20px;
+    grid-column: 2 / 4;
+    min-width: 0;
   }
 
   .cards__list-text {
     max-width: 96.7%;
+  }
+
+  .section:nth-of-type(2) {
+    grid-template-columns: 1fr;
+  }
+
+  .section:nth-of-type(2) > .cards__list-title,
+  .section:nth-of-type(2) > .cards__list {
+    grid-column: 1;
   }
 
   .gallery {
