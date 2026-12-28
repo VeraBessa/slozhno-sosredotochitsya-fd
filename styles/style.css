@@ -93,7 +93,7 @@
   min-width: 70px;
   background-color: transparent;
   border: 1px solid transparent;
-  color: var(--accent-color);
+  color: var(--text__button-color);
   padding: 2px 13px;
 }
 
@@ -134,14 +134,10 @@
 }
 
 .content {
+  display: flex;
+  flex-direction: column;
   margin: 0 10px 40px;
   gap: 50px;
-}
-
-.cards__list {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 20px;
 }
 
 .section {
@@ -149,17 +145,18 @@
   grid-template-columns: 1fr;
 }
 
-.section__content {
+.cards__list {
   display: flex;
   flex-direction: column;
   gap: 20px;
-  padding-bottom: 30px;
 }
 
-.section__content_columns {
-  display: flex;
-  flex-direction: column;
-  gap: 20px;
+.cards__list-item {
+  min-width: 0;
+}
+
+.gallery {
+  padding-top: 0;
 }
 
 .cards__list-title {
@@ -194,7 +191,7 @@
 }
 
 .cards-text_link:hover {
-  text-decoration: underline;
+  border-bottom: 1px solid var(--color-text-card);
 }
 
 .cards-text_link:focus-visible {
@@ -287,34 +284,23 @@
     margin-bottom: 60px;
   }
 
-  .cards__list {
-    gap: 70px;
-  }
-
   .section {
     grid-template-columns: repeat(3, 1fr);
     gap: 20px;
   }
 
+  .cards__list {
+    grid-column: 2 / 4;
+    gap: 20px;
+  }
+
   .cards__list-title {
     grid-column: 1;
+    margin-bottom: 0;
   }
 
   .cards__list-text {
     max-width: 96.7%;
-  }
-
-  .section__content {
-    grid-column: 2 / 4;
-    min-width: 0;
-    padding-bottom: 0;
-  }
-
-  .section__content_columns {
-    grid-column: 1/4;
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 20px;
   }
 
   .gallery {
@@ -330,10 +316,15 @@
     grid-template-columns: repeat(3, minmax(0, 1fr));
     grid-template-rows: repeat(3, 1fr);
     gap: 20px;
-    aspect-ratio: 5 / 1;
+    aspect-ratio: 1.9 / 1;
+  }
+
+  .cards__gallery-item {
+    min-width: 0;
   }
 
   .cards__img {
+    width: 100%;
     height: 100%;
     object-fit: cover;
   }
@@ -401,9 +392,10 @@
     line-height: 23.4px;
   }
 
-  .section__content_columns {
+ .section:nth-of-type(2) > .cards__list {
     grid-column: 1 / 4;
-    grid-template-columns: repeat(3, 1fr);
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 20px;
   }
 
