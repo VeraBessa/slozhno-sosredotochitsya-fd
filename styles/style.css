@@ -117,7 +117,7 @@
   padding: 0 10px;
   color: var(--color-title);
   text-shadow: 4px 4px 0 var(--accent-color);
-  word-spacing: 10px;
+  word-spacing: 4px;
 }
 
 .hero__text {
@@ -278,10 +278,16 @@
     max-width: 364px;
     justify-self: end;
     margin-right: 20px;
+    position: relative;
+    bottom: 13px;
   }
 
   .content {
-    gap: 83px;
+    gap: 80px;
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-top: 60px;
+    margin-bottom: 20px;
   }
 
   .section {
@@ -301,7 +307,7 @@
   }
 
   .cards__list-text {
-    max-width: 96.7%;
+    max-width: 99%;
   }
 
   .section:nth-of-type(2) {
@@ -315,6 +321,8 @@
 
   .gallery {
     padding-top: 35px;
+    position: relative;
+    bottom: 40px;
   }
 
   .gallery__title {
@@ -389,6 +397,8 @@
 
   .hero__text {
     max-width: 491px;
+    position: relative;
+    bottom: 10px;
   }
 
   .section__content {
@@ -404,6 +414,8 @@
 
   .content {
     gap: 67px;
+    margin: 0 20px 60px;
+    margin-bottom: 61px;
   }
 
   .cards__list-title {
@@ -426,8 +438,15 @@
     gap: 20px;
   }
 
+  .section__columns {
+    position: relative;
+    top: 10px
+  }
+
   .gallery {
     padding-top: 15px;
+    position: relative;
+    bottom: 0;
   }
 
   .footer {
